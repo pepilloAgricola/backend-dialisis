@@ -1,0 +1,33 @@
+# Core Django
+Django==5.2.5
+djangorestframework==3.15.2
+
+# Authentication & Security
+djangorestframework-simplejwt==5.5.1
+PyJWT==2.10.1
+
+# Database
+psycopg2-binary==2.9.9
+
+# API Features
+django-filter==24.3
+django-cors-headers==4.4.0
+
+# Development & Testing
+pytest==8.3.3
+pytest-django==4.9.0
+factory-boy==3.3.1
+
+# Production
+gunicorn==23.0.0
+whitenoise==6.8.2
+
+# Monitoring & Logging
+sentry-sdk==2.17.0
+
+# Data Analysis (for future features)
+pandas==2.2.3
+numpy==2.1.2
+
+# Documentation
+drf-spectacular==0.27.2

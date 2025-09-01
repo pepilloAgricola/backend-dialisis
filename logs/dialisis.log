@@ -1,0 +1,610 @@
+INFO 2025-09-01 21:14:15,729 autoreload 8116 1104 Watching for file changes with StatReloader
+INFO 2025-09-01 21:14:18,293 basehttp 8116 7612 "GET / HTTP/1.1" 302 0
+WARNING 2025-09-01 21:14:18,396 log 8116 7612 Unauthorized: /api/
+WARNING 2025-09-01 21:14:18,398 basehttp 8116 7612 "GET /api/ HTTP/1.1" 401 58
+WARNING 2025-09-01 21:14:18,488 log 8116 7612 Not Found: /favicon.ico
+INFO 2025-09-01 21:14:18,489 basehttp 8116 7612 - Broken pipe from ('127.0.0.1', 59691)
+WARNING 2025-09-01 21:14:43,820 log 8116 2512 Unauthorized: /api/
+WARNING 2025-09-01 21:14:43,821 basehttp 8116 2512 "GET /api/ HTTP/1.1" 401 58
+WARNING 2025-09-01 21:17:11,227 log 8116 11164 Unauthorized: /api/
+WARNING 2025-09-01 21:17:11,227 basehttp 8116 11164 "GET /api/ HTTP/1.1" 401 58
+INFO 2025-09-01 21:17:18,758 autoreload 5976 304 Watching for file changes with StatReloader
+WARNING 2025-09-01 21:17:47,099 log 5976 3280 Unauthorized: /api/
+WARNING 2025-09-01 21:17:47,100 basehttp 5976 3280 "GET /api/ HTTP/1.1" 401 58
+WARNING 2025-09-01 21:17:48,502 log 5976 3280 Unauthorized: /api/
+WARNING 2025-09-01 21:17:48,503 basehttp 5976 3280 "GET /api/ HTTP/1.1" 401 58
+INFO 2025-09-01 21:18:42,374 autoreload 9484 8796 Watching for file changes with StatReloader
+INFO 2025-09-01 21:18:44,303 basehttp 5976 3280 "GET / HTTP/1.1" 302 0
+WARNING 2025-09-01 21:18:44,419 log 5976 3280 Unauthorized: /api/
+WARNING 2025-09-01 21:18:44,420 basehttp 5976 3280 "GET /api/ HTTP/1.1" 401 58
+INFO 2025-09-01 21:18:49,569 basehttp 5976 3280 "GET /api HTTP/1.1" 301 0
+WARNING 2025-09-01 21:18:49,641 log 5976 9800 Unauthorized: /api/
+WARNING 2025-09-01 21:18:49,641 basehttp 5976 9800 "GET /api/ HTTP/1.1" 401 58
+WARNING 2025-09-01 21:18:54,811 log 5976 9800 Not Found: /api/admin
+WARNING 2025-09-01 21:18:54,811 basehttp 5976 9800 "GET /api/admin HTTP/1.1" 404 9526
+INFO 2025-09-01 21:19:04,354 basehttp 5976 9800 "GET /admin/ HTTP/1.1" 200 8361
+INFO 2025-09-01 21:19:04,505 basehttp 5976 9232 "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 200 380
+INFO 2025-09-01 21:19:04,505 basehttp 5976 9800 "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 331
+INFO 2025-09-01 21:19:06,811 basehttp 5976 9800 "GET /admin/ HTTP/1.1" 200 8361
+ERROR 2025-09-01 21:19:14,405 log 5976 9800 Internal Server Error: /admin/balance/diabalance/add/
+Traceback (most recent call last):
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\options.py", line 840, in get_form
+    return modelform_factory(self.model, **defaults)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\forms\models.py", line 654, in modelform_factory
+    return type(form)(class_name, (form,), form_class_attrs)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\forms\models.py", line 312, in __new__
+    fields = fields_for_model(
+        opts.model,
+    ...<11 lines>...
+        form_declared_fields=new_class.declared_fields,
+    )
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\forms\models.py", line 207, in fields_for_model
+    raise FieldError(
+    ...<2 lines>...
+    )
+django.core.exceptions.FieldError: 'fecha' cannot be specified for DiaBalance model form as it is a non-editable field
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\options.py", line 719, in wrapper
+    return self.admin_site.admin_view(view)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\utils\decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\utils\decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\views\decorators\cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\sites.py", line 246, in inner
+    return view(request, *args, **kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\options.py", line 1984, in add_view
+    return self.changeform_view(request, None, form_url, extra_context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\utils\decorators.py", line 48, in _wrapper
+    return bound_method(*args, **kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\utils\decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\utils\decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\options.py", line 1840, in changeform_view
+    return self._changeform_view(request, object_id, form_url, extra_context)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\options.py", line 1878, in _changeform_view
+    ModelForm = self.get_form(
+        request, obj, change=not add, fields=flatten_fieldsets(fieldsets)
+    )
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\options.py", line 842, in get_form
+    raise FieldError(
+    ...<2 lines>...
+    )
+django.core.exceptions.FieldError: 'fecha' cannot be specified for DiaBalance model form as it is a non-editable field. Check fields/fieldsets/exclude attributes of class DiaBalanceAdmin.
+ERROR 2025-09-01 21:19:14,412 basehttp 5976 9800 "GET /admin/balance/diabalance/add/ HTTP/1.1" 500 168964
+INFO 2025-09-01 21:19:17,307 basehttp 5976 9800 "GET /admin/ HTTP/1.1" 200 8361
+ERROR 2025-09-01 21:19:18,460 log 5976 9800 Internal Server Error: /admin/balance/diabalance/add/
+Traceback (most recent call last):
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\options.py", line 840, in get_form
+    return modelform_factory(self.model, **defaults)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\forms\models.py", line 654, in modelform_factory
+    return type(form)(class_name, (form,), form_class_attrs)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\forms\models.py", line 312, in __new__
+    fields = fields_for_model(
+        opts.model,
+    ...<11 lines>...
+        form_declared_fields=new_class.declared_fields,
+    )
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\forms\models.py", line 207, in fields_for_model
+    raise FieldError(
+    ...<2 lines>...
+    )
+django.core.exceptions.FieldError: 'fecha' cannot be specified for DiaBalance model form as it is a non-editable field
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\options.py", line 719, in wrapper
+    return self.admin_site.admin_view(view)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\utils\decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\utils\decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\views\decorators\cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\sites.py", line 246, in inner
+    return view(request, *args, **kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\options.py", line 1984, in add_view
+    return self.changeform_view(request, None, form_url, extra_context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\utils\decorators.py", line 48, in _wrapper
+    return bound_method(*args, **kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\utils\decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\utils\decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\options.py", line 1840, in changeform_view
+    return self._changeform_view(request, object_id, form_url, extra_context)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\options.py", line 1878, in _changeform_view
+    ModelForm = self.get_form(
+        request, obj, change=not add, fields=flatten_fieldsets(fieldsets)
+    )
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\options.py", line 842, in get_form
+    raise FieldError(
+    ...<2 lines>...
+    )
+django.core.exceptions.FieldError: 'fecha' cannot be specified for DiaBalance model form as it is a non-editable field. Check fields/fieldsets/exclude attributes of class DiaBalanceAdmin.
+ERROR 2025-09-01 21:19:18,470 basehttp 5976 9800 "GET /admin/balance/diabalance/add/ HTTP/1.1" 500 168964
+INFO 2025-09-01 21:19:59,772 autoreload 5976 304 C:\Users\jose.rios\Documents\Programas\Proyecto\dialisisPERITONEAL\balance\admin.py changed, reloading.
+INFO 2025-09-01 21:20:00,723 autoreload 9484 8796 C:\Users\jose.rios\Documents\Programas\Proyecto\dialisisPERITONEAL\balance\admin.py changed, reloading.
+INFO 2025-09-01 21:20:01,660 autoreload 3760 5936 Watching for file changes with StatReloader
+INFO 2025-09-01 21:20:10,689 autoreload 3760 5936 C:\Users\jose.rios\Documents\Programas\Proyecto\dialisisPERITONEAL\balance\admin.py changed, reloading.
+INFO 2025-09-01 21:20:11,523 autoreload 5556 10096 Watching for file changes with StatReloader
+INFO 2025-09-01 21:20:20,575 basehttp 5556 5216 "GET /admin/balance/diabalance/add/ HTTP/1.1" 200 26608
+INFO 2025-09-01 21:20:20,756 basehttp 5556 5216 "GET /static/admin/img/icon-viewlink.svg HTTP/1.1" 200 581
+INFO 2025-09-01 21:20:20,768 basehttp 5556 2664 - Broken pipe from ('127.0.0.1', 63572)
+INFO 2025-09-01 21:20:20,806 basehttp 5556 4820 - Broken pipe from ('127.0.0.1', 63570)
+INFO 2025-09-01 21:20:20,823 basehttp 5556 7520 - Broken pipe from ('127.0.0.1', 63573)
+INFO 2025-09-01 21:20:20,824 basehttp 5556 2528 "GET /static/admin/img/icon-deletelink.svg HTTP/1.1" 200 392
+INFO 2025-09-01 21:20:20,824 basehttp 5556 3280 "GET /static/admin/img/icon-unknown.svg HTTP/1.1" 200 655
+INFO 2025-09-01 21:20:20,857 basehttp 5556 9232 - Broken pipe from ('127.0.0.1', 63574)
+INFO 2025-09-01 21:20:20,859 basehttp 5556 9084 - Broken pipe from ('127.0.0.1', 63575)
+INFO 2025-09-01 21:20:20,872 basehttp 5556 7268 - Broken pipe from ('127.0.0.1', 63577)
+INFO 2025-09-01 21:20:20,875 basehttp 5556 9024 - Broken pipe from ('127.0.0.1', 63576)
+INFO 2025-09-01 21:20:20,880 basehttp 5556 4912 - Broken pipe from ('127.0.0.1', 63578)
+INFO 2025-09-01 21:20:20,908 basehttp 5556 7400 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:20:21,018 basehttp 5556 3280 "GET /static/admin/img/inline-delete.svg HTTP/1.1" 200 537
+INFO 2025-09-01 21:20:21,019 basehttp 5556 7400 "GET /static/admin/img/icon-clock.svg HTTP/1.1" 200 677
+INFO 2025-09-01 21:20:46,051 basehttp 5556 5216 "POST /admin/balance/diabalance/add/ HTTP/1.1" 200 27226
+INFO 2025-09-01 21:20:46,158 basehttp 5556 7400 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-09-01 21:20:46,306 log 5556 7400 Not Found: /favicon.ico
+INFO 2025-09-01 21:20:46,307 basehttp 5556 7400 - Broken pipe from ('127.0.0.1', 63571)
+INFO 2025-09-01 21:20:55,004 basehttp 5556 5216 "POST /admin/balance/diabalance/add/ HTTP/1.1" 200 27101
+INFO 2025-09-01 21:20:55,118 basehttp 5556 3280 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+ERROR 2025-09-01 21:21:09,330 log 5556 5216 Internal Server Error: /admin/balance/diabalance/add/
+Traceback (most recent call last):
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\options.py", line 719, in wrapper
+    return self.admin_site.admin_view(view)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\utils\decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\utils\decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\views\decorators\cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\sites.py", line 246, in inner
+    return view(request, *args, **kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\options.py", line 1984, in add_view
+    return self.changeform_view(request, None, form_url, extra_context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\utils\decorators.py", line 48, in _wrapper
+    return bound_method(*args, **kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\utils\decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\utils\decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\options.py", line 1843, in changeform_view
+    return self._changeform_view(request, object_id, form_url, extra_context)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\options.py", line 1893, in _changeform_view
+    if all_valid(formsets) and form_validated:
+       ~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\forms\formsets.py", line 584, in all_valid
+    return all([formset.is_valid() for formset in formsets])
+                ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\forms\formsets.py", line 384, in is_valid
+    self.errors
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\forms\formsets.py", line 366, in errors
+    self.full_clean()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\forms\formsets.py", line 429, in full_clean
+    form_errors = form.errors
+                  ^^^^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\forms\forms.py", line 201, in errors
+    self.full_clean()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\forms\forms.py", line 339, in full_clean
+    self._post_clean()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\forms\models.py", line 498, in _post_clean
+    self.instance.full_clean(exclude=exclude, validate_unique=False)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\db\models\base.py", line 1654, in full_clean
+    self.clean()
+    ~~~~~~~~~~^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\dialisisPERITONEAL\balance\models.py", line 168, in clean
+    MedicalValidators.validate_intercambio_frequency(self.dia, self.hora)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\dialisisPERITONEAL\balance\validators.py", line 115, in validate_intercambio_frequency
+    intercambios_existentes = dia_balance.intercambios.filter(
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        hora__isnull=False
+        ^^^^^^^^^^^^^^^^^^
+    ).order_by('hora')
+    ^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+                   ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\db\models\fields\related_descriptors.py", line 760, in get_queryset
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: 'DiaBalance' instance needs to have a primary key value before this relationship can be used.
+ERROR 2025-09-01 21:21:09,342 basehttp 5556 5216 "POST /admin/balance/diabalance/add/ HTTP/1.1" 500 176620
+INFO 2025-09-01 21:21:38,479 autoreload 5556 10096 C:\Users\jose.rios\Documents\Programas\Proyecto\dialisisPERITONEAL\balance\admin.py changed, reloading.
+INFO 2025-09-01 21:21:39,463 autoreload 4288 4180 Watching for file changes with StatReloader
+INFO 2025-09-01 21:21:49,526 autoreload 4288 4180 C:\Users\jose.rios\Documents\Programas\Proyecto\dialisisPERITONEAL\balance\admin.py changed, reloading.
+INFO 2025-09-01 21:21:50,418 autoreload 9456 4488 Watching for file changes with StatReloader
+INFO 2025-09-01 21:22:12,438 basehttp 9456 3204 "POST /admin/balance/diabalance/add/ HTTP/1.1" 302 0
+INFO 2025-09-01 21:22:12,655 basehttp 9456 3204 "GET /admin/balance/diabalance/ HTTP/1.1" 200 14669
+INFO 2025-09-01 21:22:12,769 basehttp 9456 3204 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:22:12,850 basehttp 9456 4288 "GET /static/admin/img/search.svg HTTP/1.1" 200 458
+INFO 2025-09-01 21:22:12,920 basehttp 9456 3204 "GET /static/admin/img/icon-yes.svg HTTP/1.1" 200 436
+INFO 2025-09-01 21:22:12,928 basehttp 9456 3092 "GET /static/admin/img/sorting-icons.svg HTTP/1.1" 200 1097
+INFO 2025-09-01 21:22:12,939 basehttp 9456 1104 "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 200 331
+INFO 2025-09-01 21:22:27,042 basehttp 9456 3204 "GET /admin/balance/intercambio/ HTTP/1.1" 200 12198
+INFO 2025-09-01 21:22:27,158 basehttp 9456 3092 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:22:30,272 basehttp 9456 3204 "GET /admin/balance/intercambio/ HTTP/1.1" 200 12198
+INFO 2025-09-01 21:22:30,380 basehttp 9456 3092 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:22:30,581 basehttp 9456 3204 "GET /admin/balance/intercambio/ HTTP/1.1" 200 12198
+INFO 2025-09-01 21:22:30,819 basehttp 9456 3092 - Broken pipe from ('127.0.0.1', 63692)
+INFO 2025-09-01 21:22:30,838 basehttp 9456 3204 "GET /admin/balance/intercambio/ HTTP/1.1" 200 12198
+INFO 2025-09-01 21:22:30,931 basehttp 9456 4288 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:22:33,710 basehttp 9456 3204 "GET /admin/balance/diabalance/ HTTP/1.1" 200 14424
+INFO 2025-09-01 21:22:33,808 basehttp 9456 4288 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:22:40,819 basehttp 9456 3204 "GET /admin/balance/diabalance/1/change/ HTTP/1.1" 200 27035
+INFO 2025-09-01 21:22:40,929 basehttp 9456 4288 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:23:10,478 basehttp 9456 3204 "POST /admin/balance/diabalance/1/change/ HTTP/1.1" 302 0
+INFO 2025-09-01 21:23:10,594 basehttp 9456 3204 "GET /admin/balance/diabalance/add/ HTTP/1.1" 200 21613
+INFO 2025-09-01 21:23:10,752 basehttp 9456 4288 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:23:29,641 basehttp 9456 3204 "POST /admin/balance/diabalance/add/ HTTP/1.1" 200 21532
+INFO 2025-09-01 21:23:29,786 basehttp 9456 4288 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:23:31,743 basehttp 9456 3204 "POST /admin/balance/diabalance/add/ HTTP/1.1" 200 21532
+INFO 2025-09-01 21:23:31,858 basehttp 9456 4288 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:23:36,753 basehttp 9456 3204 "GET /admin/balance/intercambio/ HTTP/1.1" 200 15466
+INFO 2025-09-01 21:23:36,862 basehttp 9456 4288 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:23:38,679 basehttp 9456 3204 "GET /admin/balance/intercambio/1/change/ HTTP/1.1" 200 22129
+INFO 2025-09-01 21:23:38,797 basehttp 9456 4288 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:24:08,063 basehttp 9456 3204 "GET /admin/balance/diabalance/ HTTP/1.1" 200 14378
+INFO 2025-09-01 21:24:08,176 basehttp 9456 4288 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:24:15,668 basehttp 9456 3204 "GET /admin/balance/diabalance/1/change/ HTTP/1.1" 200 29842
+INFO 2025-09-01 21:24:15,778 basehttp 9456 4288 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:24:28,858 basehttp 9456 3204 "GET /admin/balance/diabalance/ HTTP/1.1" 200 14378
+INFO 2025-09-01 21:24:28,966 basehttp 9456 4288 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:24:31,436 basehttp 9456 3204 "GET /admin/balance/diabalance/1/change/ HTTP/1.1" 200 29842
+INFO 2025-09-01 21:24:31,542 basehttp 9456 4288 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:24:36,273 basehttp 9456 3204 "POST /admin/balance/diabalance/1/change/ HTTP/1.1" 200 30159
+INFO 2025-09-01 21:24:36,410 basehttp 9456 4288 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:25:25,026 basehttp 9456 3204 "POST /admin/balance/diabalance/1/change/ HTTP/1.1" 200 33262
+INFO 2025-09-01 21:25:25,156 basehttp 9456 4288 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:25:43,213 basehttp 9456 3204 "POST /admin/balance/diabalance/1/change/ HTTP/1.1" 200 33038
+INFO 2025-09-01 21:25:43,324 basehttp 9456 4288 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:25:51,353 basehttp 9456 3204 "POST /admin/balance/diabalance/1/change/ HTTP/1.1" 200 33038
+INFO 2025-09-01 21:25:51,496 basehttp 9456 4288 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:26:02,226 basehttp 9456 3204 "POST /admin/balance/diabalance/1/change/ HTTP/1.1" 200 32813
+INFO 2025-09-01 21:26:02,347 basehttp 9456 4288 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:26:17,017 basehttp 9456 3204 "POST /admin/balance/diabalance/1/change/ HTTP/1.1" 302 0
+INFO 2025-09-01 21:26:17,140 basehttp 9456 3204 "GET /admin/balance/diabalance/1/change/ HTTP/1.1" 200 35813
+INFO 2025-09-01 21:26:17,356 basehttp 9456 4288 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:26:21,127 basehttp 9456 3204 "GET /admin/balance/intercambio/ HTTP/1.1" 200 16890
+INFO 2025-09-01 21:26:21,233 basehttp 9456 4288 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:26:24,338 basehttp 9456 3204 "GET /admin/balance/diabalance/ HTTP/1.1" 200 14379
+INFO 2025-09-01 21:26:24,457 basehttp 9456 4288 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:28:27,539 autoreload 9456 4488 C:\Users\jose.rios\Documents\Programas\Proyecto\dialisisPERITONEAL\balance\models.py changed, reloading.
+INFO 2025-09-01 21:28:28,568 autoreload 1772 6292 Watching for file changes with StatReloader
+INFO 2025-09-01 21:28:38,517 autoreload 1772 6292 C:\Users\jose.rios\Documents\Programas\Proyecto\dialisisPERITONEAL\balance\models.py changed, reloading.
+INFO 2025-09-01 21:28:39,386 autoreload 5116 10268 Watching for file changes with StatReloader
+INFO 2025-09-01 21:28:55,741 autoreload 5116 10268 C:\Users\jose.rios\Documents\Programas\Proyecto\dialisisPERITONEAL\balance\serializers.py changed, reloading.
+INFO 2025-09-01 21:28:56,598 autoreload 10176 7508 Watching for file changes with StatReloader
+INFO 2025-09-01 21:29:12,310 autoreload 10176 7508 C:\Users\jose.rios\Documents\Programas\Proyecto\dialisisPERITONEAL\balance\views.py changed, reloading.
+INFO 2025-09-01 21:29:13,322 autoreload 8996 9024 Watching for file changes with StatReloader
+INFO 2025-09-01 21:30:19,219 autoreload 8660 9840 Watching for file changes with StatReloader
+INFO 2025-09-01 21:30:55,706 autoreload 8660 9840 C:\Users\jose.rios\Documents\Programas\Proyecto\dialisisPERITONEAL\balance\admin.py changed, reloading.
+INFO 2025-09-01 21:30:56,574 autoreload 10180 1040 Watching for file changes with StatReloader
+INFO 2025-09-01 21:31:17,586 basehttp 10180 6760 "GET /admin/balance/diabalance/ HTTP/1.1" 200 14379
+INFO 2025-09-01 21:31:17,750 basehttp 10180 6760 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:31:21,991 basehttp 10180 6760 "POST /admin/balance/diabalance/ HTTP/1.1" 200 9847
+INFO 2025-09-01 21:31:22,030 basehttp 10180 7212 "GET /static/admin/js/cancel.js HTTP/1.1" 304 0
+INFO 2025-09-01 21:31:23,179 basehttp 10180 6760 "POST /admin/balance/diabalance/ HTTP/1.1" 302 0
+INFO 2025-09-01 21:31:23,281 basehttp 10180 6760 "GET /admin/balance/diabalance/ HTTP/1.1" 200 11539
+INFO 2025-09-01 21:31:23,395 basehttp 10180 7212 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:31:25,421 basehttp 10180 6760 "GET /admin/balance/intercambio/ HTTP/1.1" 200 11832
+INFO 2025-09-01 21:31:25,538 basehttp 10180 7212 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:31:26,944 basehttp 10180 6760 "GET /admin/balance/diabalance/ HTTP/1.1" 200 11394
+INFO 2025-09-01 21:31:27,089 basehttp 10180 7212 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:31:28,772 basehttp 10180 6760 "GET /admin/users/customuser/ HTTP/1.1" 200 13780
+INFO 2025-09-01 21:31:28,897 basehttp 10180 7212 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:31:34,360 basehttp 10180 6760 "GET /admin/balance/diabalance/ HTTP/1.1" 200 11394
+INFO 2025-09-01 21:31:34,596 basehttp 10180 7212 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:31:38,125 basehttp 10180 6760 "GET /admin/balance/diabalance/add/ HTTP/1.1" 200 21124
+INFO 2025-09-01 21:31:38,277 basehttp 10180 7212 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:32:01,477 basehttp 10180 6760 "GET /admin/balance/intercambio/add/ HTTP/1.1" 200 21521
+INFO 2025-09-01 21:32:01,641 basehttp 10180 7212 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:32:11,577 basehttp 10180 6760 "GET /admin/balance/diabalance/add/ HTTP/1.1" 200 21124
+INFO 2025-09-01 21:32:11,698 basehttp 10180 7212 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:32:17,964 basehttp 10180 6760 "POST /admin/balance/diabalance/add/ HTTP/1.1" 200 21333
+INFO 2025-09-01 21:32:18,087 basehttp 10180 7212 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:32:19,644 basehttp 10180 6760 "POST /admin/balance/diabalance/add/ HTTP/1.1" 200 21333
+INFO 2025-09-01 21:32:19,775 basehttp 10180 7212 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:32:20,409 basehttp 10180 6760 "POST /admin/balance/diabalance/add/ HTTP/1.1" 200 21333
+INFO 2025-09-01 21:32:20,539 basehttp 10180 7212 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:32:20,872 basehttp 10180 6760 "POST /admin/balance/diabalance/add/ HTTP/1.1" 200 21333
+INFO 2025-09-01 21:32:20,995 basehttp 10180 7212 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:32:21,663 basehttp 10180 6760 "POST /admin/balance/diabalance/add/ HTTP/1.1" 200 21333
+INFO 2025-09-01 21:32:21,797 basehttp 10180 7212 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:32:33,225 basehttp 10180 6760 "POST /admin/balance/diabalance/add/ HTTP/1.1" 302 0
+INFO 2025-09-01 21:32:33,330 basehttp 10180 6760 "GET /admin/balance/diabalance/add/ HTTP/1.1" 200 21412
+INFO 2025-09-01 21:32:33,466 basehttp 10180 7212 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:32:38,156 basehttp 10180 6760 "GET /admin/balance/diabalance/ HTTP/1.1" 200 14424
+INFO 2025-09-01 21:32:38,396 basehttp 10180 7212 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:32:48,244 basehttp 10180 6760 "GET /admin/balance/diabalance/ HTTP/1.1" 200 14424
+INFO 2025-09-01 21:32:48,366 basehttp 10180 7212 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:32:48,613 basehttp 10180 6760 "GET /admin/balance/diabalance/ HTTP/1.1" 200 14424
+INFO 2025-09-01 21:32:48,723 basehttp 10180 7212 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:32:49,387 basehttp 10180 6760 "GET /admin/balance/diabalance/ HTTP/1.1" 200 14424
+INFO 2025-09-01 21:32:49,481 basehttp 10180 7212 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:32:49,727 basehttp 10180 6760 "GET /admin/balance/diabalance/ HTTP/1.1" 200 14424
+INFO 2025-09-01 21:32:49,841 basehttp 10180 7212 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:32:50,627 basehttp 10180 6760 "GET /admin/balance/diabalance/ HTTP/1.1" 200 14424
+INFO 2025-09-01 21:32:50,838 basehttp 10180 7212 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:33:33,989 basehttp 10180 6760 "GET /admin/balance/diabalance/ HTTP/1.1" 200 14424
+INFO 2025-09-01 21:33:34,086 basehttp 10180 7212 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:33:35,814 basehttp 10180 6760 "GET /admin/balance/diabalance/ HTTP/1.1" 200 14424
+INFO 2025-09-01 21:33:35,913 basehttp 10180 7212 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:33:39,887 basehttp 10180 6760 "POST /admin/balance/diabalance/ HTTP/1.1" 200 9432
+INFO 2025-09-01 21:33:41,052 basehttp 10180 6760 "POST /admin/balance/diabalance/ HTTP/1.1" 302 0
+INFO 2025-09-01 21:33:41,141 basehttp 10180 6760 "GET /admin/balance/diabalance/ HTTP/1.1" 200 11539
+INFO 2025-09-01 21:33:41,248 basehttp 10180 7212 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:33:42,275 basehttp 10180 6760 "GET /admin/balance/diabalance/add/ HTTP/1.1" 200 21124
+INFO 2025-09-01 21:33:42,404 basehttp 10180 7212 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:35:05,815 autoreload 10180 1040 C:\Users\jose.rios\Documents\Programas\Proyecto\dialisisPERITONEAL\balance\models.py changed, reloading.
+INFO 2025-09-01 21:35:06,809 autoreload 2656 3628 Watching for file changes with StatReloader
+INFO 2025-09-01 21:35:12,681 basehttp 2656 10144 "GET /admin/balance/diabalance/add/ HTTP/1.1" 200 21124
+INFO 2025-09-01 21:35:12,808 basehttp 2656 10144 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:35:17,241 basehttp 2656 10144 "GET /admin/balance/diabalance/add/ HTTP/1.1" 200 21124
+INFO 2025-09-01 21:35:17,373 basehttp 2656 8660 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:35:17,495 autoreload 2656 3628 C:\Users\jose.rios\Documents\Programas\Proyecto\dialisisPERITONEAL\balance\serializers.py changed, reloading.
+INFO 2025-09-01 21:35:18,519 autoreload 9520 11180 Watching for file changes with StatReloader
+INFO 2025-09-01 21:35:19,193 basehttp 9520 7212 "GET /admin/balance/diabalance/add/ HTTP/1.1" 200 21124
+INFO 2025-09-01 21:35:19,317 basehttp 9520 1388 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:35:19,774 basehttp 9520 7212 "GET /admin/balance/intercambio/ HTTP/1.1" 200 11832
+INFO 2025-09-01 21:35:19,881 basehttp 9520 1388 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:35:22,346 basehttp 9520 7212 "GET /admin/balance/diabalance/ HTTP/1.1" 200 11394
+INFO 2025-09-01 21:35:22,463 basehttp 9520 1388 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:35:23,911 basehttp 9520 7212 "GET /admin/balance/diabalance/add/ HTTP/1.1" 200 21124
+INFO 2025-09-01 21:35:24,087 basehttp 9520 1388 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:35:37,758 autoreload 9520 11180 C:\Users\jose.rios\Documents\Programas\Proyecto\dialisisPERITONEAL\balance\views.py changed, reloading.
+INFO 2025-09-01 21:35:38,813 autoreload 2932 2656 Watching for file changes with StatReloader
+INFO 2025-09-01 21:35:58,362 autoreload 2932 2656 C:\Users\jose.rios\Documents\Programas\Proyecto\dialisisPERITONEAL\balance\admin.py changed, reloading.
+INFO 2025-09-01 21:35:59,204 autoreload 6704 4488 Watching for file changes with StatReloader
+INFO 2025-09-01 21:36:18,024 basehttp 6704 6084 "GET /admin/balance/diabalance/add/ HTTP/1.1" 200 21323
+INFO 2025-09-01 21:36:18,123 basehttp 6704 6084 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:36:20,726 basehttp 6704 6084 "POST /admin/balance/diabalance/add/ HTTP/1.1" 200 21532
+INFO 2025-09-01 21:36:20,825 basehttp 6704 6700 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:36:26,747 basehttp 6704 6084 "GET /admin/users/customuser/ HTTP/1.1" 200 13780
+INFO 2025-09-01 21:36:26,850 basehttp 6704 6700 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:37:00,225 autoreload 4476 5936 Watching for file changes with StatReloader
+INFO 2025-09-01 21:37:05,292 basehttp 4476 6500 "GET /admin/balance/intercambio/ HTTP/1.1" 200 12198
+INFO 2025-09-01 21:37:05,407 basehttp 4476 6500 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:37:06,625 basehttp 4476 6500 "GET /admin/balance/intercambio/add/ HTTP/1.1" 200 21639
+INFO 2025-09-01 21:37:06,736 basehttp 4476 10312 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+ERROR 2025-09-01 21:37:26,977 log 4476 6500 Internal Server Error: /admin/balance/intercambio/add/
+Traceback (most recent call last):
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\options.py", line 719, in wrapper
+    return self.admin_site.admin_view(view)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\utils\decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\utils\decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\views\decorators\cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\sites.py", line 246, in inner
+    return view(request, *args, **kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\options.py", line 1984, in add_view
+    return self.changeform_view(request, None, form_url, extra_context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\utils\decorators.py", line 48, in _wrapper
+    return bound_method(*args, **kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\utils\decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\utils\decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\options.py", line 1843, in changeform_view
+    return self._changeform_view(request, object_id, form_url, extra_context)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\options.py", line 1888, in _changeform_view
+    form_validated = form.is_valid()
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\forms\forms.py", line 206, in is_valid
+    return self.is_bound and not self.errors
+                                 ^^^^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\forms\forms.py", line 201, in errors
+    self.full_clean()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\forms\forms.py", line 339, in full_clean
+    self._post_clean()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\forms\models.py", line 498, in _post_clean
+    self.instance.full_clean(exclude=exclude, validate_unique=False)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\db\models\base.py", line 1654, in full_clean
+    self.clean()
+    ~~~~~~~~~~^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\dialisisPERITONEAL\balance\models.py", line 166, in clean
+    if self.dia:
+       ^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\db\models\fields\related_descriptors.py", line 271, in __get__
+    raise self.RelatedObjectDoesNotExist(
+        "%s has no %s." % (self.field.model.__name__, self.field.name)
+    )
+balance.models.Intercambio.dia.RelatedObjectDoesNotExist: Intercambio has no dia.
+ERROR 2025-09-01 21:37:26,988 basehttp 4476 6500 "POST /admin/balance/intercambio/add/ HTTP/1.1" 500 155048
+INFO 2025-09-01 21:38:08,655 autoreload 4476 5936 C:\Users\jose.rios\Documents\Programas\Proyecto\dialisisPERITONEAL\balance\admin.py changed, reloading.
+INFO 2025-09-01 21:38:09,830 autoreload 5636 6792 Watching for file changes with StatReloader
+ERROR 2025-09-01 21:38:36,227 log 5636 6352 Internal Server Error: /admin/balance/intercambio/add/
+Traceback (most recent call last):
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\options.py", line 719, in wrapper
+    return self.admin_site.admin_view(view)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\utils\decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\utils\decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\views\decorators\cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\sites.py", line 246, in inner
+    return view(request, *args, **kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\options.py", line 1984, in add_view
+    return self.changeform_view(request, None, form_url, extra_context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\utils\decorators.py", line 48, in _wrapper
+    return bound_method(*args, **kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\utils\decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\utils\decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\options.py", line 1843, in changeform_view
+    return self._changeform_view(request, object_id, form_url, extra_context)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\options.py", line 1888, in _changeform_view
+    form_validated = form.is_valid()
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\forms\forms.py", line 206, in is_valid
+    return self.is_bound and not self.errors
+                                 ^^^^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\forms\forms.py", line 201, in errors
+    self.full_clean()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\forms\forms.py", line 339, in full_clean
+    self._post_clean()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\forms\models.py", line 498, in _post_clean
+    self.instance.full_clean(exclude=exclude, validate_unique=False)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\db\models\base.py", line 1654, in full_clean
+    self.clean()
+    ~~~~~~~~~~^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\dialisisPERITONEAL\balance\models.py", line 166, in clean
+    if self.dia:
+       ^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\db\models\fields\related_descriptors.py", line 271, in __get__
+    raise self.RelatedObjectDoesNotExist(
+        "%s has no %s." % (self.field.model.__name__, self.field.name)
+    )
+balance.models.Intercambio.dia.RelatedObjectDoesNotExist: Intercambio has no dia.
+ERROR 2025-09-01 21:38:36,238 basehttp 5636 6352 "POST /admin/balance/intercambio/add/ HTTP/1.1" 500 155048
+WARNING 2025-09-01 21:38:40,977 log 5636 6352 Unauthorized: /api/
+WARNING 2025-09-01 21:38:40,978 basehttp 5636 6352 "GET /api/ HTTP/1.1" 401 58
+INFO 2025-09-01 21:38:46,579 basehttp 5636 6352 "GET /admin/ HTTP/1.1" 200 10660
+INFO 2025-09-01 21:38:46,724 basehttp 5636 6352 - Broken pipe from ('127.0.0.1', 50355)
+INFO 2025-09-01 21:38:50,075 basehttp 5636 6108 "GET /admin/balance/diabalance/ HTTP/1.1" 200 11394
+INFO 2025-09-01 21:38:50,196 basehttp 5636 10148 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:38:52,192 basehttp 5636 6108 "GET /admin/balance/diabalance/add/ HTTP/1.1" 200 21323
+INFO 2025-09-01 21:38:52,251 basehttp 5636 6108 - Broken pipe from ('127.0.0.1', 50366)
+INFO 2025-09-01 21:38:52,340 basehttp 5636 10148 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:38:58,423 basehttp 5636 10148 "POST /admin/balance/diabalance/add/ HTTP/1.1" 302 0
+INFO 2025-09-01 21:38:58,522 basehttp 5636 10148 "GET /admin/balance/diabalance/ HTTP/1.1" 200 14669
+INFO 2025-09-01 21:38:58,651 basehttp 5636 10148 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:39:00,882 basehttp 5636 10148 "GET /admin/balance/intercambio/ HTTP/1.1" 200 12198
+INFO 2025-09-01 21:39:00,994 basehttp 5636 10148 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:39:02,492 basehttp 5636 10148 "GET /admin/balance/intercambio/add/ HTTP/1.1" 200 21709
+INFO 2025-09-01 21:39:02,702 basehttp 5636 10148 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:39:23,566 basehttp 5636 10148 "POST /admin/balance/intercambio/add/ HTTP/1.1" 302 0
+INFO 2025-09-01 21:39:23,660 basehttp 5636 10148 "GET /admin/balance/intercambio/ HTTP/1.1" 200 15723
+INFO 2025-09-01 21:39:23,769 basehttp 5636 10148 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:39:27,652 basehttp 5636 10148 "GET /admin/balance/intercambio/add/ HTTP/1.1" 200 21709
+INFO 2025-09-01 21:39:27,762 basehttp 5636 10148 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+ERROR 2025-09-01 21:39:31,858 log 5636 10148 Internal Server Error: /admin/balance/intercambio/add/
+Traceback (most recent call last):
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\options.py", line 719, in wrapper
+    return self.admin_site.admin_view(view)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\utils\decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\utils\decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\views\decorators\cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\sites.py", line 246, in inner
+    return view(request, *args, **kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\options.py", line 1984, in add_view
+    return self.changeform_view(request, None, form_url, extra_context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\utils\decorators.py", line 48, in _wrapper
+    return bound_method(*args, **kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\utils\decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\utils\decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\options.py", line 1843, in changeform_view
+    return self._changeform_view(request, object_id, form_url, extra_context)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\contrib\admin\options.py", line 1888, in _changeform_view
+    form_validated = form.is_valid()
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\forms\forms.py", line 206, in is_valid
+    return self.is_bound and not self.errors
+                                 ^^^^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\forms\forms.py", line 201, in errors
+    self.full_clean()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\forms\forms.py", line 339, in full_clean
+    self._post_clean()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\forms\models.py", line 498, in _post_clean
+    self.instance.full_clean(exclude=exclude, validate_unique=False)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\db\models\base.py", line 1654, in full_clean
+    self.clean()
+    ~~~~~~~~~~^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\dialisisPERITONEAL\balance\models.py", line 166, in clean
+    if self.dia:
+       ^^^^^^^^
+  File "C:\Users\jose.rios\Documents\Programas\Proyecto\venv\Lib\site-packages\django\db\models\fields\related_descriptors.py", line 271, in __get__
+    raise self.RelatedObjectDoesNotExist(
+        "%s has no %s." % (self.field.model.__name__, self.field.name)
+    )
+balance.models.Intercambio.dia.RelatedObjectDoesNotExist: Intercambio has no dia.
+ERROR 2025-09-01 21:39:31,863 basehttp 5636 10148 "POST /admin/balance/intercambio/add/ HTTP/1.1" 500 155039
+INFO 2025-09-01 21:39:56,463 autoreload 5636 6792 C:\Users\jose.rios\Documents\Programas\Proyecto\dialisisPERITONEAL\balance\admin.py changed, reloading.
+INFO 2025-09-01 21:39:57,461 autoreload 9836 5696 Watching for file changes with StatReloader
+INFO 2025-09-01 21:40:21,457 autoreload 9836 5696 C:\Users\jose.rios\Documents\Programas\Proyecto\dialisisPERITONEAL\balance\admin.py changed, reloading.
+INFO 2025-09-01 21:40:22,408 autoreload 3440 6052 Watching for file changes with StatReloader
+INFO 2025-09-01 21:40:36,611 autoreload 3440 6052 C:\Users\jose.rios\Documents\Programas\Proyecto\dialisisPERITONEAL\balance\models.py changed, reloading.
+INFO 2025-09-01 21:40:37,398 autoreload 10824 4488 Watching for file changes with StatReloader
+INFO 2025-09-01 21:41:22,717 autoreload 9456 6476 Watching for file changes with StatReloader
+INFO 2025-09-01 21:42:00,320 autoreload 9456 6476 C:\Users\jose.rios\Documents\Programas\Proyecto\dialisisPERITONEAL\balance\admin.py changed, reloading.
+INFO 2025-09-01 21:42:01,401 autoreload 10060 10548 Watching for file changes with StatReloader
+INFO 2025-09-01 21:42:47,587 basehttp 10060 2620 "GET /admin/balance/intercambio HTTP/1.1" 301 0
+INFO 2025-09-01 21:42:47,756 basehttp 10060 2620 "GET /admin/balance/intercambio/ HTTP/1.1" 200 15474
+INFO 2025-09-01 21:42:47,880 basehttp 10060 2620 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:42:50,319 basehttp 10060 2620 "GET /admin/balance/diabalance/ HTTP/1.1" 200 14378
+INFO 2025-09-01 21:42:50,448 basehttp 10060 3268 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:42:51,540 basehttp 10060 2620 "GET /admin/balance/diabalance/3/change/ HTTP/1.1" 200 29896
+INFO 2025-09-01 21:42:51,689 basehttp 10060 3268 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-09-01 21:43:14,831 basehttp 10060 2620 "GET /admin/balance/intercambio/ HTTP/1.1" 200 15474
+INFO 2025-09-01 21:43:15,054 basehttp 10060 3268 "GET /admin/jsi18n/ HTTP/1.1" 200 3342

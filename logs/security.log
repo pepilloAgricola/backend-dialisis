@@ -1,0 +1,12 @@
+ERROR 2025-09-01 21:21:09,341 middleware 5556 5216 OPERATION: POST /admin/balance/diabalance/add/ by jose.rios (paciente) - SERVER_ERROR (500) in 0.157s
+ERROR 2025-09-01 21:22:12,437 middleware 9456 3204 OPERATION: POST /admin/balance/diabalance/add/ by jose.rios (paciente) - SERVER_ERROR (302) in 0.096s
+ERROR 2025-09-01 21:23:10,477 middleware 9456 3204 OPERATION: POST /admin/balance/diabalance/1/change/ by jose.rios (paciente) - SERVER_ERROR (302) in 0.116s
+ERROR 2025-09-01 21:26:17,016 middleware 9456 3204 OPERATION: POST /admin/balance/diabalance/1/change/ by jose.rios (paciente) - SERVER_ERROR (302) in 0.103s
+ERROR 2025-09-01 21:31:23,178 middleware 10180 6760 OPERATION: POST /admin/balance/diabalance/ by jose.rios (paciente) - SERVER_ERROR (302) in 0.114s
+ERROR 2025-09-01 21:32:33,225 middleware 10180 6760 OPERATION: POST /admin/balance/diabalance/add/ by jose.rios (paciente) - SERVER_ERROR (302) in 0.089s
+ERROR 2025-09-01 21:33:41,050 middleware 10180 6760 OPERATION: POST /admin/balance/diabalance/ by jose.rios (paciente) - SERVER_ERROR (302) in 0.085s
+ERROR 2025-09-01 21:37:26,987 middleware 4476 6500 OPERATION: POST /admin/balance/intercambio/add/ by jose.rios (paciente) - SERVER_ERROR (500) in 0.114s
+ERROR 2025-09-01 21:38:36,237 middleware 5636 6352 OPERATION: POST /admin/balance/intercambio/add/ by jose.rios (paciente) - SERVER_ERROR (500) in 0.130s
+ERROR 2025-09-01 21:38:58,422 middleware 5636 10148 OPERATION: POST /admin/balance/diabalance/add/ by jose.rios (paciente) - SERVER_ERROR (302) in 0.082s
+ERROR 2025-09-01 21:39:23,565 middleware 5636 10148 OPERATION: POST /admin/balance/intercambio/add/ by jose.rios (paciente) - SERVER_ERROR (302) in 0.084s
+ERROR 2025-09-01 21:39:31,862 middleware 5636 10148 OPERATION: POST /admin/balance/intercambio/add/ by jose.rios (paciente) - SERVER_ERROR (500) in 0.112s
